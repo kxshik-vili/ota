@@ -1,0 +1,18 @@
+[
+  {
+    "datetime": 1798889551,
+    "files": [
+      {
+        "filename": "PixelOS_vili-17.2-20270102-1132.zip",
+        "os_patch_level": "2026-12-05",
+        "os_sdk_level": 37,
+        "sha256": "bf72a06c3580fc7c1355878fd1373f791436166e4e1963579b3219bd36a1668c",
+        "size": 3050339856,
+        "url": "https://unicorn.serverhive.in/ksxhik/PixelOS_vili-17.2-20270102-1132.zip",
+        "ota_property_files": "payload_metadata.bin:4469:52015,payload.bin:4469:3050332070,payload_properties.txt:3050336597:155,apex_info.pb:2087:1451,care_map.pb:3585:837,metadata:69:680,metadata.pb:817:1222                        "
+      }
+    ],
+    "type": "ci",
+    "version": "17.2"
+  }
+]
